@@ -5,9 +5,11 @@ import FooterComponents from "../components/FooterComponents.astro";
 import ArtDest from "../components/ArtDest.astro";
 import "../styles/global.css";
 import { Image } from "astro:assets";
+const pageTitle =
+  "Un retorno marcado por las lesiones: Valber Huerta se retira del fútbol tras rescindir contrato con U. Católica";
 ---
 
-<Layout>
+<Layout title={pageTitle}>
   <HeaderComponents />
 
   <div class="bg-slate-800 text-slate-100">

@@ -5,9 +5,11 @@ import FooterComponents from "../components/FooterComponents.astro";
 import ArtDest from "../components/ArtDest.astro";
 import "../styles/global.css";
 import { Image } from "astro:assets";
+const pageTitle =
+  "¡Épica remontada! Palmeiras aplastó a liga de quito y se clasificó a la final de copa libertadores 2025";
 ---
 
-<Layout>
+<Layout title={pageTitle}>
   <HeaderComponents />
 
   <div class="bg-slate-800 text-slate-100">
@@ -100,10 +102,10 @@ import { Image } from "astro:assets";
         </main>
 
         <aside>
-          <h2 <ArtDest></h2>
+          <ArtDest />
         </aside>
       </div>
+      <FooterComponents />
     </div>
-  </div>
-  <FooterComponents />
-</Layout>
+  </div></Layout
+>

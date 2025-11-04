@@ -5,9 +5,11 @@ import FooterComponents from "../components/FooterComponents.astro";
 import ArtDest from "../components/ArtDest.astro";
 import "../styles/global.css";
 import { Image } from "astro:assets";
+const pageTitle =
+  "¿SE LE AGOTA EL CRÉDITO A ÁLVAREZ? LOS PARTIDOS QUE LE QUEDAN A U. DE CHILE EN 2025 TRAS SUMAR TRES DERROTAS AL HILO";
 ---
 
-<Layout>
+<Layout title={pageTitle}>
   <HeaderComponents />
 
   <div class="bg-slate-800 text-slate-100">

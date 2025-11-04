@@ -4,9 +4,10 @@ import "../styles/global.css";
 import { Image } from "astro:assets";
 import HeaderComponents from "../components/HeaderComponents.astro";
 import FooterComponents from "../components/FooterComponents.astro";
+const pageTitle = "¿Quiénes somos? - PrensaFutbol";
 ---
 
-<Layout>
+<Layout title={pageTitle}>
   <HeaderComponents />
 
   <section class="relative py-16 md:py-24 bg-slate-800">

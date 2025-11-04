@@ -5,9 +5,11 @@ import FooterComponents from "../components/FooterComponents.astro";
 import ArtDest from "../components/ArtDest.astro";
 import "../styles/global.css";
 import { Image } from "astro:assets";
+const pageTitle =
+  "Francia vs. Chile: Horario, posibles XI y dónde ver por TV y streaming el debut de La Roja en el Mundial Sub 17";
 ---
 
-<Layout>
+<Layout title={pageTitle}>
   <HeaderComponents />
 
   <div class="bg-slate-800 text-slate-100">
@@ -130,11 +132,6 @@ import { Image } from "astro:assets";
         </main>
 
         <aside>
-          <h2
-            class="text-xl font-bold uppercase text-white border-b-4 border-red-600 pb-2 mb-6"
-          >
-            Noticias Destacadas
-          </h2>
           <ArtDest />
         </aside>
       </div>

@@ -5,9 +5,11 @@ import FooterComponents from "../components/FooterComponents.astro";
 import ArtDest from "../components/ArtDest.astro";
 import "../styles/global.css";
 import { Image } from "astro:assets";
+const pageTitle =
+  "Erick Pulgar por la segunda: Flamengo aguantó el resultado y eliminó a Racing para avanzar a la final de Copa Libertadores";
 ---
 
-<Layout>
+<Layout title={pageTitle}>
   <HeaderComponents />
 
   <div class="bg-slate-800 text-slate-100">

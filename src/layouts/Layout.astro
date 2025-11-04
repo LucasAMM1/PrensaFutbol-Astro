@@ -1,3 +1,9 @@
+---
+// 1. Recibe la propiedad 'title' que se pasa desde la página
+// También se establece un valor por defecto si no se proporciona ninguno.
+const { title = "Prensa Fútbol: Noticias Deportivas" } = Astro.props;
+---
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -5,11 +11,14 @@
     <meta name="viewport" content="width=device-width" />
     <link rel="icon" type="image/svg+xml" href="/favicon.png" />
     <meta name="generator" content={Astro.generator} />
-    <title>Prensa Fútbol: Noticias Deportivas</title>
+
+    <title>{title}</title>
   </head>
+
   <body>
     <slot />
   </body>
-</html>
 
-<style></style>
+
+  <style></style>
+</html>
